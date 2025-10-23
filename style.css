@@ -1,0 +1,111 @@
+@font-face{
+    font-family: 'Figtree-VariableFont_wght';
+    src: url('Fonts/Figtree-VariableFont_wght.ttf' ) format('truetype');
+}
+body{
+    font-family: 'Figtree-VariableFont_wght';
+    background-color: rgb(255, 255, 255);
+    justify-content: center;
+    display: grid;
+    height: auto;
+}
+main{
+    background-color: rgb(255, 255, 255);
+    border-radius: 1.5rem;
+    box-shadow: 0px 1.25rem 2.5rem -1.25rem rgb(167, 167, 167);
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-bottom: 2rem;
+    height: auto;
+    margin: 2rem auto;
+}
+form{
+    margin: auto;
+    width: 100%;
+    padding: 0px 1.875rem;
+}
+
+
+h1{
+    font-size: xx-large;
+    font-weight: bold;
+    padding: 1.25rem;
+    margin: 4rem auto;
+    text-align: center;
+    color: rgb(12, 12, 12);;
+
+
+    /* adding graient to text
+    background: linear-gradient(to right, #08f7af, #377dff); 
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; */
+}
+p{
+    margin: auto;
+    margin-top: -5rem;
+    color: rgb(58, 58, 58);
+    text-align: center;
+}
+
+input, textarea{
+    border-radius: 1.125rem;
+    padding: 0.625rem 0.75rem;
+    border: 0.5px solid rgb(97, 97, 97);
+    color: aliceblue;
+    background-color:rgb(243, 255, 250);
+}
+label{
+    font-weight: medium;
+    color:  rgb(58, 58, 58);
+}
+.mailandnumber {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.mailnum{
+   display: flex;
+   flex-direction: column;
+   line-height: 1.5rem;
+}
+.password {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.pass{
+   display: flex;
+   flex-direction: column;
+   line-height: 1.5rem;
+}
+
+#Name,#Comments {
+    margin-top: 0.5rem;
+}
+
+
+button{
+    background: linear-gradient(to right, #08f7af, #377dff); 
+    border-radius: 1rem;
+    color: aliceblue;
+    border: 0px;
+    padding: 0.9rem 9.4rem;
+    margin: auto;
+    display: grid;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: medium;
+    font-weight: bolder;
+    text-decoration: none;
+    box-shadow:  0rem 0.15rem 0.4rem rgb(131, 131, 131);
+}
+button:hover{
+    background-color: aqua;
+    cursor: grab;
+    color:rgb(5, 5, 53) ;
+}
+
+.signin a{
+    text-decoration: none;
+    color: rgb(58, 58, 58);
+}
