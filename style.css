@@ -51,7 +51,7 @@ input, textarea{
     border-radius: 1.125rem;
     padding: 0.625rem 0.75rem;
     border: 0.5px solid rgb(97, 97, 97);
-    color: aliceblue;
+    color: rgb(31, 31, 31);
     background-color:rgb(243, 255, 250);
 }
 label{
@@ -109,3 +109,4 @@ button:hover{
     text-decoration: none;
     color: rgb(58, 58, 58);
 }
+
